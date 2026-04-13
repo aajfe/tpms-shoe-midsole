@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Data (regenerate with scripts)
+data/raw/stl/*.stl
+
+# OS
+.DS_Store
+.AppleDouble
+._*
+.Spotlight-V100
+.Trashes
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Images (generated)
+figs/*.png
+figs/*.pdf
+
+# Torch / ML
+*.pth
+*.pt
+*.ckpt
+checkpoints/
