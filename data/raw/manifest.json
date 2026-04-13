@@ -1,0 +1,252 @@
+[
+  {
+    "id": 0,
+    "type": "gyroid",
+    "type_display": "Gyroid",
+    "cell_size_mm": 2.057,
+    "wall_thickness_mm": 0.38,
+    "num_cells": [
+      3,
+      3,
+      3
+    ],
+    "num_cells_total": 27,
+    "lattice_volume_mm3": 8.313641706240531e-05,
+    "total_volume_mm3": 234.99933821099992,
+    "volume_fraction": 3.5377298376797655e-07,
+    "surface_area_mm2": 353.32105327642086,
+    "num_vertices": 836664,
+    "num_faces": 1660836,
+    "bbox_mm": [
+      6.170999999999999,
+      6.170999999999999,
+      6.170999999999999
+    ],
+    "stl_file": "data/raw/stl/tpms_0000_gyroid_cs2.057_wt0.38.stl"
+  },
+  {
+    "id": 1,
+    "type": "gyroid",
+    "type_display": "Gyroid",
+    "cell_size_mm": 3.785,
+    "wall_thickness_mm": 0.266,
+    "num_cells": [
+      3,
+      3,
+      3
+    ],
+    "num_cells_total": 27,
+    "lattice_volume_mm3": 0.0005179479038109521,
+    "total_volume_mm3": 1464.068563875,
+    "volume_fraction": 3.537729834455852e-07,
+    "surface_area_mm2": 1196.2796106953265,
+    "num_vertices": 836664,
+    "num_faces": 1660836,
+    "bbox_mm": [
+      11.355,
+      11.355,
+      11.355
+    ],
+    "stl_file": "data/raw/stl/tpms_0001_gyroid_cs3.785_wt0.266.stl"
+  },
+  {
+    "id": 2,
+    "type": "gyroid",
+    "type_display": "Gyroid",
+    "cell_size_mm": 1.726,
+    "wall_thickness_mm": 0.431,
+    "num_cells": [
+      3,
+      3,
+      3
+    ],
+    "num_cells_total": 27,
+    "lattice_volume_mm3": 4.9114622108955196e-05,
+    "total_volume_mm3": 138.830899752,
+    "volume_fraction": 3.537729871137542e-07,
+    "surface_area_mm2": 248.76112705976587,
+    "num_vertices": 836664,
+    "num_faces": 1660836,
+    "bbox_mm": [
+      5.178,
+      5.178,
+      5.178
+    ],
+    "stl_file": "data/raw/stl/tpms_0002_gyroid_cs1.726_wt0.431.stl"
+  },
+  {
+    "id": 3,
+    "type": "schwarz_p",
+    "type_display": "Schwarz-P",
+    "cell_size_mm": 3.56,
+    "wall_thickness_mm": 0.227,
+    "num_cells": [
+      3,
+      3,
+      3
+    ],
+    "num_cells_total": 27,
+    "lattice_volume_mm3": 384.1328625002582,
+    "total_volume_mm3": 1218.186432,
+    "volume_fraction": 0.3153317525213236,
+    "surface_area_mm2": 805.1557343941827,
+    "num_vertices": 652464,
+    "num_faces": 1296504,
+    "bbox_mm": [
+      10.68,
+      10.68,
+      10.68
+    ],
+    "stl_file": "data/raw/stl/tpms_0003_schwarz_p_cs3.56_wt0.227.stl"
+  },
+  {
+    "id": 4,
+    "type": "schwarz_p",
+    "type_display": "Schwarz-P",
+    "cell_size_mm": 2.718,
+    "wall_thickness_mm": 0.484,
+    "num_cells": [
+      3,
+      3,
+      3
+    ],
+    "num_cells_total": 27,
+    "lattice_volume_mm3": 170.9542200125077,
+    "total_volume_mm3": 542.140836264,
+    "volume_fraction": 0.31533175252133216,
+    "surface_area_mm2": 469.33052262771804,
+    "num_vertices": 652464,
+    "num_faces": 1296504,
+    "bbox_mm": [
+      8.154,
+      8.154,
+      8.154
+    ],
+    "stl_file": "data/raw/stl/tpms_0004_schwarz_p_cs2.718_wt0.484.stl"
+  },
+  {
+    "id": 5,
+    "type": "schwarz_d",
+    "type_display": "Schwarz-D (Neovius)",
+    "cell_size_mm": 1.907,
+    "wall_thickness_mm": 0.328,
+    "num_cells": [
+      3,
+      3,
+      3
+    ],
+    "num_cells_total": 27,
+    "lattice_volume_mm3": 0.010607708086015603,
+    "total_volume_mm3": 187.247420361,
+    "volume_fraction": 5.665075687325721e-05,
+    "surface_area_mm2": 396.2664334117539,
+    "num_vertices": 1036800,
+    "num_faces": 2057220,
+    "bbox_mm": [
+      5.721,
+      5.721,
+      5.721
+    ],
+    "stl_file": "data/raw/stl/tpms_0005_schwarz_d_cs1.907_wt0.328.stl"
+  },
+  {
+    "id": 6,
+    "type": "schwarz_d",
+    "type_display": "Schwarz-D (Neovius)",
+    "cell_size_mm": 3.089,
+    "wall_thickness_mm": 0.191,
+    "num_cells": [
+      3,
+      3,
+      3
+    ],
+    "num_cells_total": 27,
+    "lattice_volume_mm3": 0.045084079360838976,
+    "total_volume_mm3": 795.8248371629999,
+    "volume_fraction": 5.665075686951061e-05,
+    "surface_area_mm2": 1039.7327326796499,
+    "num_vertices": 1036800,
+    "num_faces": 2057220,
+    "bbox_mm": [
+      9.267,
+      9.267,
+      9.267
+    ],
+    "stl_file": "data/raw/stl/tpms_0006_schwarz_d_cs3.089_wt0.191.stl"
+  },
+  {
+    "id": 7,
+    "type": "diamond",
+    "type_display": "Diamond",
+    "cell_size_mm": 3.389,
+    "wall_thickness_mm": 0.422,
+    "num_cells": [
+      3,
+      3,
+      3
+    ],
+    "num_cells_total": 27,
+    "lattice_volume_mm3": 0.00037457720295369645,
+    "total_volume_mm3": 1050.9413274629999,
+    "volume_fraction": 3.564206613302911e-07,
+    "surface_area_mm2": 959.0561932037915,
+    "num_vertices": 836664,
+    "num_faces": 1660836,
+    "bbox_mm": [
+      10.167,
+      10.167,
+      10.167
+    ],
+    "stl_file": "data/raw/stl/tpms_0007_diamond_cs3.389_wt0.422.stl"
+  },
+  {
+    "id": 8,
+    "type": "diamond",
+    "type_display": "Diamond",
+    "cell_size_mm": 2.361,
+    "wall_thickness_mm": 0.323,
+    "num_cells": [
+      3,
+      3,
+      3
+    ],
+    "num_cells_total": 27,
+    "lattice_volume_mm3": 0.00012665273913407363,
+    "total_volume_mm3": 355.346240787,
+    "volume_fraction": 3.564206528640083e-07,
+    "surface_area_mm2": 465.47128094686724,
+    "num_vertices": 836664,
+    "num_faces": 1660836,
+    "bbox_mm": [
+      7.083,
+      7.083,
+      7.083
+    ],
+    "stl_file": "data/raw/stl/tpms_0008_diamond_cs2.361_wt0.323.stl"
+  },
+  {
+    "id": 9,
+    "type": "primitive",
+    "type_display": "Primitive",
+    "cell_size_mm": 2.793,
+    "wall_thickness_mm": 0.163,
+    "num_cells": [
+      3,
+      3,
+      3
+    ],
+    "num_cells_total": 27,
+    "lattice_volume_mm3": 125.40830724363362,
+    "total_volume_mm3": 588.2698239390003,
+    "volume_fraction": 0.2131816084053253,
+    "surface_area_mm2": 386.57008599969674,
+    "num_vertices": 513936,
+    "num_faces": 1027860,
+    "bbox_mm": [
+      8.375102491277827,
+      8.375102491277827,
+      8.375102491277827
+    ],
+    "stl_file": "data/raw/stl/tpms_0009_primitive_cs2.793_wt0.163.stl"
+  }
+]

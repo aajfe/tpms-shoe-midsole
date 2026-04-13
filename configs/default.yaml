@@ -1,0 +1,119 @@
+# TPMS 鞋底逆向设计 — 全局配置
+
+project:
+  name: "tpms-shoe-midsole"
+  description: "Deep learning inverse design of TPMS lattice structures for customized shoe midsole"
+
+# ── TPMS 参数化空间 ──────────────────────────────────────────
+geometry:
+  # 5 种 TPMS 类型: gyroid, schwarz_p, schwarz_d, diamond, primitive
+  types: [gyroid, schwarz_p, schwarz_d, diamond, primitive]
+  
+  # 单元尺寸范围 (mm)
+  cell_size_range: [1.5, 4.0]
+  
+  # 壁厚范围 (mm)
+  wall_thickness_range: [0.15, 0.6]
+  
+  # 固定参数
+  width: 1.0        # 鞋底样本宽度 (mm)
+  height: 10.0      # 鞋底样本高度 (mm)
+  
+  # 单元阵列
+  num_cells: [3, 3, 3]
+
+# ── 网格生成 ─────────────────────────────────────────────────
+generation:
+  output_dir: "data/raw"
+  n_samples: 200           # LHS 采样数量（初稿，可扩展到 500+）
+  resolution: 100           # Marching Cubes 每单元分辨率
+  seed: 42
+
+# ── FEM 仿真参数 ─────────────────────────────────────────────
+simulation:
+  software: abaqus          # abaqus | fenics | ansys
+  material:                  # TPU (热塑性聚氨酯弹性体，鞋底常用)
+    name: "TPU"
+    youngs_modulus: 30.0    # MPa (软)
+    poissons_ratio: 0.45
+    density: 1.21            # g/cm³
+  load_case:
+    type: uniaxial_compression
+    max_strain: 0.5         # 50% 压缩
+    num_points: 50          # σ-ε 曲线采样点数
+  boundary:
+    fixed_face: bottom
+    load_face: top
+
+# ── 数据集 ───────────────────────────────────────────────────
+dataset:
+  train_ratio: 0.7
+  val_ratio: 0.15
+  test_ratio: 0.15
+  batch_size: 32
+  num_workers: 0
+
+# ── 正向代理模型 (MLP) ────────────────────────────────────────
+forward_model:
+  type: mlp
+  input_dim: 5              # [cell_size, wall, type_0hot(5)]
+  hidden_dims: [256, 128, 64]
+  output_seq_len: 50        # 输出 σ-ε 曲线点数
+  dropout: 0.2
+
+# ── 逆向设计模型 (条件 VAE) ───────────────────────────────────
+inverse_model:
+  type: cvae
+  latent_dim: 16
+  
+  # 编码器
+  encoder:
+    curve_encoder: lstm     # lstm | transformer | mlp
+    hidden_size: 128
+    num_layers: 2
+  
+  # 潜空间先验
+  prior_net:
+    hidden_dim: 64
+  
+  # 解码器
+  decoder:
+    hidden_sizes: [128, 64]
+    output_dim: 2            # [cell_size_norm, wall_norm]
+
+# ── 训练 ─────────────────────────────────────────────────────
+training:
+  device: mps                # mps (Mac M4) | cuda | cpu
+  num_epochs: 300
+  learning_rate: 0.001
+  weight_decay: 1.0e-5
+  scheduler:
+    type: cosine
+    warmup_epochs: 10
+  gradient_clip: 1.0
+  early_stopping:
+    patience: 30
+    min_delta: 1.0e-5
+  seed: 42
+
+# ── 评估 ─────────────────────────────────────────────────────
+evaluation:
+  baselines:
+    - gpr
+    - dnn
+    - kriging
+  metrics:
+    - mse
+    - rmse
+    - r2
+    - mae
+  n_test_samples: 100
+
+# ── 论文可视化 ───────────────────────────────────────────────
+visualization:
+  dpi: 200
+  style: "seaborn-v0_8-darkgrid"
+  format: "png"
+  font:
+    family: "Arial"
+    size: 12
